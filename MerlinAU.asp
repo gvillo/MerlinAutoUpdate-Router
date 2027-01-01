@@ -2328,7 +2328,7 @@ function InitializeFields()
 // Tokenize input line string, respecting quoted substrings //
 function Tokenize (inputStr)
 {
-    var regex = /(?:[^\s"]+|"[^"]*")+/g;
+    var regex = /(?:[^\s"']+|"[^"]*"|'[^']*')+/g;
     return inputStr.match(regex) || [];
 }
 
